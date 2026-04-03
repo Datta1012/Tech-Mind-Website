@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container my-5">
+
+<style>
+.services-header{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.services-intro{
+  text-align:center;
+  max-width:900px;
+  margin:0 auto 40px auto;
+  font-size:17px;
+  line-height:1.7;
+}
+
+.product-card{
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:15px;
+  transition:0.3s;
+  height:100%;
+  background:#fff;
+}
+
+.product-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.product-img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+.product-title{
+  font-weight:700;
+  color:#0d6efd;
+}
+
+.product-desc{
+  font-size:14px;
+  color:#555;
+}
+</style>
+
+<h2 class="services-header">Our Products</h2>
+
+<div class="services-intro">
+<p>
+At <b>Tech Mind</b>, we build smart digital solutions that simplify real-world operations.  
+Our products focus on automation, efficiency, and modern user experience.  
+We specialize in developing systems that reduce manual work and improve performance  
+for businesses like hotels, restaurants, and enterprises.  
+Our goal is to deliver scalable, reliable, and user-friendly technology solutions.
+</p>
+</div>
+
+<!-- 🔥 PRODUCT GRID -->
+<div class="row">
+
+  <!-- 🔹 PRODUCT 1: HOTEL APP -->
+  <div class="col-md-4 mb-4">
+    <div class="product-card">
+
+      <!-- 🔥 IMAGE (change path later if needed) -->
+      <img src="/static/images/hotel.png" class="product-img">
+
+      <h5 class="product-title">Smart Hotel QR Ordering System</h5>
+
+      <p class="product-desc">
+        A modern contactless ordering system where customers scan QR codes, 
+        view menus, place orders, and pay directly from their mobile devices. 
+        This system improves service speed, reduces staff workload, and 
+        enhances customer experience with real-time updates.
+      </p>
+
+      <ul style="font-size:13px; padding-left:18px;">
+        <li>QR-based ordering</li>
+        <li>Real-time admin dashboard</li>
+        <li>Order status (Pending / Completed)</li>
+        <li>Cash & Online payment</li>
+        <li>Table & Room management</li>
+      </ul>
+
+    </div>
+  </div>
+
+  <!-- 🔹 FUTURE PRODUCT SLOT -->
+  <!-- तू future product add करू शकतो -->
+  <!-- Example -->
+  {#
+  <div class="col-md-4 mb-4">
+    <div class="product-card">
+      <img src="/static/images/hotel.png" class="product-img">
+      <h5 class="product-title">Product Name</h5>
+      <p class="product-desc">
+        Description of your second product.
+      </p>
+    </div>
+  </div>
+  #}
+
+</div>
+
+</div>
+{% endblock %}
